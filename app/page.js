@@ -30,12 +30,8 @@ I’m a Full-Stack Developer focused on backend engineering and AI-driven soluti
           
 
           <div className="border border-gray-800 rounded-2xl p-6 hover:border-gray-600 transition">
-<video
-  src="/extension-demo.mov"
-  controls
-  autoPlay={false}
-  muted
-  loop
+<img
+  src="/translator.png"
   className="mb-4 aspect-video rounded-xl w-full shadow-lg"
 />
             <h3 className="text-xl font-semibold">Chrome Extension – AI Translator</h3>
@@ -53,12 +49,8 @@ I’m a Full-Stack Developer focused on backend engineering and AI-driven soluti
           </div>
 
           <div className="border border-gray-800 rounded-2xl p-6 hover:border-gray-600 transition">
-<video
-  src="/yoursana-website.mov"
-  controls
-  autoPlay={false}
-  muted
-  loop
+<img
+  src="/yoursana.png"
   className="mb-4 aspect-video rounded-xl w-full shadow-lg"
 />
             <h3 className="text-xl font-semibold">Clothing Brand Website</h3>
@@ -77,12 +69,8 @@ I’m a Full-Stack Developer focused on backend engineering and AI-driven soluti
           </div>
 
           <div className="border border-gray-800 rounded-2xl p-6 hover:border-gray-600 transition">
-<video
-  src="/Aimouse.mov"
-  controls
-  autoPlay={false}
-  muted
-  loop
+<img
+  src="/aimouse.png"
   className="mb-4 aspect-video rounded-xl w-full shadow-lg"
 />
             <h3 className="text-xl font-semibold">AI Virtual Mouse</h3>
